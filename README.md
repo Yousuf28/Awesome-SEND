@@ -44,6 +44,10 @@ note: HTML version created using Adobe from PDF version
 
 - [Generating .XPT Files With SAS, R and Python_youtube_](https://www.youtube.com/watch?v=L-A5POEU-JE)
 
+## Databases / search tools
+
+- [Precedia](https://precedia.bio) - Free search and CC BY 4.0 dataset of what FDA and EMA accepted in nonclinical packages for 455 approved drugs, quoted verbatim with page numbers.
+
 ## Guidance
 - [FDA Guidance - Estimating the Maximum Safe Starting Dose in Initial Clinical Trials for Therapeutics in Adult Healthy Volunteers](https://www.fda.gov/media/72309/download)
 
